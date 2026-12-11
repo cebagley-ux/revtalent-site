@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RevTalent | Atlanta Sales &amp; GTM Recruiting for Small Businesses</title>
+<meta name="claude:search" content="A one-page website for RevTalent, a go-to-market recruiting firm for small and growing businesses that also offers resume services for sales professionals. Visitors read which roles it fills, how a search works, the two pricing models, client resume results with a before-and-after, and the founder's background, then book a call. Cream, charcoal, sage and forest green with a serif logo and an org-chart illustration of open sales seats.">
+<meta name="description" content="Atlanta-based RevTalent finds sales, marketing and recruiting hires for small and growing businesses. Work directly with a founder who's in sales herself.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RevTalent">
+<meta property="og:title" content="RevTalent | Atlanta Sales &amp; GTM Recruiting">
+<meta property="og:description" content="Sales, marketing and recruiting hires for small and growing businesses. Work directly with a founder who's in sales herself.">
+<meta property="og:url" content="https://revtalentrecruiting.com/">
+<meta property="og:image" content="https://revtalentrecruiting.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional, warm and direct, a founder talking
+   IDEA a sales team org chart with open seats being filled
+   PICTURE SVG org chart: leader, managers, rows of seats; open seats dashed sage, filled seats forest
+   COLOUR cream ground from the logo, charcoal ink, forest green lead, sage support
+   TYPE Playfair Display (from her original site and logo R) + Lato
+   LAYOUT laptop: title and CTAs left, org chart right; phone: title, chart, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#EAE7E0,#151a16);--paper:light-dark(#F5F3EE,#1d241f);--ink:light-dark(#2E2E2E,#ECE9E2);--soft:light-dark(#5c5c58,#b9b6ae);--forest:light-dark(#2F4F3A,#8FB58A);--forest-ink:light-dark(#F5F3EE,#151a16);--sage:light-dark(#9CAF88,#5f7856);--sage-bg:light-dark(#DDE5D3,#243026);--line:light-dark(#d3cfc5,#323b34)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Lato,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,42px)}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(48px,6vw,88px);padding-inline:max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:1.5px solid var(--forest);transition:background .2s,color .2s}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn.solid:hover{background:var(--forest);border-color:var(--forest);color:var(--forest-ink)}
+.btn.ghost{color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--sage-bg)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sage);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,18px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand img{width:38px;height:44px;border-radius:6px;object-fit:cover}
+.brand span{font-family:"Playfair Display",Georgia,serif;font-size:22px}
+.links{display:flex;gap:22px;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:15px;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+.nav .btn{min-height:40px;padding:0 18px;font-size:14.5px}
+@media(max-width:760px){.links{display:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="logo-mark.jpg" alt="RevTalent logo"><span>RevTalent Recruiting</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#roles">Services</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#resumes">Resume Services</a><a href="#talent">Talent Pool</a>
+    </nav>
+    <a class="btn solid" href="https://calendar.app.google/HH9jVZDgyUvqNzLF6" target="_blank" rel="noopener">Book a call</a>
+  </div>
+</header>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(44px,6vw,72px);color:var(--forest);line-height:1.04}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);margin-top:20px;max-width:34em}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.facts b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:28px;color:var(--forest);line-height:1.1}
+.facts span{font-size:14px;color:var(--soft)}
+.chart{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 18px 16px}
+.chart .fig{position:relative;min-height:360px}
+.chart .fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--soft);margin-top:10px;justify-content:center}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.chart{order:2}.hero .copy{display:contents}.hero h1{order:1}.hero p.lead{order:1}.ctas{order:3}.facts{order:4}}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <h1>Hire right. Impact lives.</h1>
+      <p class="lead">We help businesses build teams that drive growth, strengthen culture, and create lasting success. RevTalent recruits sales, marketing and recruiting talent for small and growing companies, and you work directly with me from the first call to the signed offer.</p>
+      <div class="ctas">
+        <a class="btn solid" href="https://calendar.app.google/HH9jVZDgyUvqNzLF6" target="_blank" rel="noopener">Book a 15-minute call</a>
+        <a class="btn ghost" href="#roles">See the roles I fill</a>
+      </div>
+      <div class="facts">
+        <div><b>20–25</b><span>hires a month at my busiest</span></div>
+        <div><b>4+ years</b><span>in outbound sales and GTM recruiting</span></div>
+        <div><b>1</b><span>point of contact: me</span></div>
+      </div>
+    </div>
+    <figure class="chart" style="margin:0" aria-label="Illustration of a sales team org chart with open seats being filled">
+      <div class="fig"><svg id="org" role="img" aria-hidden="true"></svg></div>
+      <div class="legend"><span><i style="background:var(--forest)"></i>Filled seat</span><span><i style="border:2px dashed var(--sage)"></i>Open seat</span></div>
+    </figure>
+  </div>
+</section>
+
+<style>
+.roles{background:var(--paper);border-block:1px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.head p{color:var(--soft);max-width:30em}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card h3{font-size:26px;margin-bottom:10px}
+.card p{color:var(--soft);font-size:15.5px}
+.card ul{margin:16px 0 0;padding:0;list-style:none}
+.card li{padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.tag{display:inline-block;background:var(--sage-bg);color:var(--forest);font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin-bottom:14px}
+@media(max-width:860px){.grid3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band roles" id="roles">
+  <div class="wrap">
+    <div class="head">
+      <h2>The roles I fill</h2>
+      <p>Go-to-market seats only. That focus is why I can tell a strong seller from someone who just interviews well.</p>
+    </div>
+    <div class="grid3">
+      <article class="card"><span class="tag">Sales</span><h3>Revenue roles</h3><p>From your first SDR to the leader who builds the team.</p>
+        <ul><li>SDRs and BDRs</li><li>Account Executives</li><li>Account Managers</li><li>Sales Managers and Directors</li></ul></article>
+      <article class="card"><span class="tag">Marketing</span><h3>Pipeline builders</h3><p>Marketers who are measured on pipeline, not just impressions.</p>
+        <ul><li>Demand generation</li><li>Marketing Managers</li><li>Content and campaigns</li><li>Marketing leadership</li></ul></article>
+      <article class="card"><span class="tag">Recruiting and GTM ops</span><h3>The people behind the team</h3><p>The roles that keep a growing team hiring and running.</p>
+        <ul><li>Recruiters and Talent leads</li><li>Revenue Operations</li><li>Customer Success</li><li>Other GTM roles, just ask</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.why .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.why h2{margin-bottom:16px}
+.why .intro{color:var(--soft)}
+.points{display:grid;gap:14px}
+.pt{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start;padding:18px 0;border-top:1px solid var(--line)}
+.pt:first-child{border-top:0;padding-top:0}
+.pt svg{width:44px;height:44px}
+.pt h3{font-size:22px;margin-bottom:4px}
+.pt p{color:var(--soft);font-size:15.5px}
+@media(max-width:860px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band why">
+  <div class="wrap">
+    <div>
+      <h2>Why teams work with RevTalent</h2>
+      <p class="intro">Big agencies hand your search to whoever's free. Small teams can't afford that. Every RevTalent search is run by the person you talked to on the first call.</p>
+    </div>
+    <div class="points">
+      <div class="pt"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--sage-bg)"/><path d="M13 27l6-7 5 4 7-9" stroke="var(--forest)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><h3>I'm in sales myself</h3><p>I've carried a quota, so I screen for what actually closes deals: discovery, pipeline habits and how someone handles a no.</p></div></div>
+      <div class="pt"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--sage-bg)"/><circle cx="22" cy="18" r="5" fill="var(--forest)"/><path d="M13 32c1.5-5 5-7 9-7s7.5 2 9 7" fill="var(--forest)"/></svg>
+        <div><h3>You work directly with me</h3><p>No junior recruiter, no handoffs. One person who knows your role, your team and your timeline.</p></div></div>
+      <div class="pt"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--sage-bg)"/><circle cx="14" cy="17" r="3.5" fill="var(--forest)"/><circle cx="30" cy="17" r="3.5" fill="var(--forest)"/><circle cx="22" cy="29" r="3.5" fill="var(--forest)"/><path d="M14 17L30 17L22 29Z" stroke="var(--forest)" stroke-width="1.8" fill="none"/></svg>
+        <div><h3>A network to start from</h3><p>I start from people I already know in Atlanta sales and marketing, not just whoever applies to a job post.</p></div></div>
+      <div class="pt"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="var(--sage-bg)"/><rect x="12" y="24" width="5" height="8" rx="1" fill="var(--forest)"/><rect x="19.5" y="18" width="5" height="14" rx="1" fill="var(--forest)"/><rect x="27" y="12" width="5" height="20" rx="1" fill="var(--forest)"/></svg>
+        <div><h3>Built for pace</h3><p>I've run recruiting at 20–25 hires a month, so a few open seats at a growing company get full attention.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{background:var(--forest);color:var(--forest-ink)}
+.how h2{margin-bottom:34px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;position:relative}
+.step{padding:0 18px 0 0;position:relative}
+.step .dot{width:46px;height:46px;border-radius:50%;background:var(--forest-ink);color:var(--forest);display:grid;place-items:center;font-family:"Playfair Display",Georgia,serif;font-size:22px;position:relative;z-index:1}
+.step::before{content:"";position:absolute;top:23px;left:46px;right:0;height:2px;background:color-mix(in srgb,var(--forest-ink) 35%,transparent)}
+.step:last-child::before{display:none}
+.step h3{font-size:24px;margin:18px 0 8px}
+.step p{font-size:15.5px;opacity:.88}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr);gap:26px}.step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:0 16px;padding:0}.step::before{top:46px;left:22px;width:2px;height:calc(100% - 20px);right:auto}.step h3{margin:8px 0 6px}.step p{grid-column:2}}
+</style>
+<section class="band how" id="how">
+  <div class="wrap">
+    <h2>How a search works</h2>
+    <div class="steps">
+      <div class="step"><div class="dot">1</div><h3>Intro call</h3><p>Fifteen minutes on the role, your team and what's slowing hiring down.</p></div>
+      <div class="step"><div class="dot">2</div><h3>Calibrate the role</h3><p>We agree on what great looks like: the profile, the must-haves and the deal-breakers.</p></div>
+      <div class="step"><div class="dot">3</div><h3>Shortlist</h3><p>I source and screen, then send a short list of vetted people with my notes on each.</p></div>
+      <div class="step"><div class="dot">4</div><h3>Interviews to offer</h3><p>You spend your time on final interviews. I handle scheduling, feedback and the offer.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.price .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px}
+.plan h3{font-size:30px;margin-bottom:8px}
+.plan .model{font-weight:600;color:var(--forest);margin-bottom:12px}
+.plan p{color:var(--soft)}
+.plan ul{margin:18px 0 0;padding:0;list-style:none}
+.plan li{padding:8px 0 8px 26px;position:relative;font-size:15.5px}
+.plan li::before{content:"";position:absolute;left:0;top:14px;width:14px;height:8px;border-left:2.5px solid var(--forest);border-bottom:2.5px solid var(--forest);transform:rotate(-45deg)}
+.price .note{margin-top:20px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.price .grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band price" id="pricing">
+  <div class="wrap">
+    <div class="head">
+      <h2>Two ways to work together</h2>
+      <p>Pick the model that fits how many roles you're hiring. We'll settle the details on our call.</p>
+    </div>
+    <div class="grid2">
+      <article class="plan"><span class="tag">One or two roles</span><h3>Per hire</h3><p class="model">A percentage of first-year salary</p>
+        <p>The simple option when you have a specific seat to fill. You pay a percentage of your new hire's first-year salary.</p>
+        <ul><li>Best for a single key hire</li><li>Full search, screening and offer support</li><li>Same one-on-one partnership</li></ul></article>
+      <article class="plan"><span class="tag">Several roles</span><h3>Monthly retainer</h3><p class="model">A set monthly fee</p>
+        <p>For teams building out sales or marketing, with several roles open at once. A predictable monthly cost while we hire as a team.</p>
+        <ul><li>Best for multiple open roles</li><li>Ongoing pipeline across your GTM team</li><li>Priority time and regular check-ins</li></ul></article>
+    </div>
+    <p class="note">Not sure which fits? Tell me what you're hiring for and I'll recommend one.</p>
+  </div>
+</section>
+
+<style>
+.about{background:var(--paper);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:center}
+.portrait{background:var(--bg);border:1px solid var(--line);border-radius:20px;aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden}
+.portrait img{width:62%;height:auto;mix-blend-mode:multiply}
+:root[data-theme=dark] .portrait img{mix-blend-mode:normal;border-radius:12px}
+.about h2{margin-bottom:18px}
+.about p{color:var(--soft);margin-bottom:14px}
+.about p strong{color:var(--ink);font-weight:600}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:320px}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <div class="portrait"><img src="logo.jpg" alt="RevTalent logo"></div>
+    <div>
+      <h2>Hi, I'm Cece</h2>
+      <p>I started RevTalent because small teams deserve the kind of recruiting partner that big companies get, without the agency runaround.</p>
+      <p>I've spent <strong>4+ years in outbound sales and go-to-market recruiting</strong>. I've run full-cycle searches for sales, SDR and BDR, marketing, customer success and RevOps roles, advised hiring managers on comp and offers, and managed a recruiting team making <strong>20–25 hires a month</strong>.</p>
+      <p>I've also <strong>carried a quota as an Account Executive</strong> and beaten it, so I know what the job takes from the inside. That's the lens I bring to every candidate I send you.</p>
+      <p>I'm based in Atlanta and a Samford University graduate.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.res .head{margin-bottom:28px}
+.wins{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:34px}
+.win{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 16px;display:grid;gap:6px;align-content:start}
+.win b{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:20px;line-height:1.15;color:var(--forest)}
+.win span{font-size:14px;color:var(--soft)}
+.win em{font-style:normal;font-size:12.5px;font-weight:700;color:var(--forest);background:var(--sage-bg);border-radius:999px;padding:2px 9px;justify-self:start}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:34px}
+.ba>div{padding:24px}
+.ba .before{background:var(--bg)}
+.ba .after{background:var(--paper);border-left:1px solid var(--line)}
+.ba h3{font-size:22px;margin-bottom:12px}
+.ba p{font-size:15px;margin-bottom:12px;color:var(--soft)}
+.ba .after p{color:var(--ink)}
+.ba mark{background:var(--sage-bg);color:var(--forest);font-weight:700;padding:0 3px;border-radius:3px}
+.ba s{color:var(--soft)}
+.inc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(20px,4vw,48px);align-items:center}
+.inc ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
+.inc li{padding-left:24px;position:relative;font-size:15.5px}
+.inc li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:7px;border-left:2.5px solid var(--forest);border-bottom:2.5px solid var(--forest);transform:rotate(-45deg)}
+.inc .cta{background:var(--forest);color:var(--forest-ink);border-radius:18px;padding:26px;display:grid;gap:12px}
+.inc .cta h3{font-size:24px}
+.inc .cta .btn{background:var(--forest-ink);color:var(--forest);border-color:var(--forest-ink)}
+.small{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:960px){.wins{grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr))}}
+@media(max-width:760px){.ba{grid-template-columns:minmax(0,1fr)}.ba .after{border-left:0;border-top:1px solid var(--line)}.inc{grid-template-columns:minmax(0,1fr)}.inc ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band res" id="resumes">
+  <div class="wrap">
+    <div class="head">
+      <h2>Resume services for sales professionals</h2>
+      <p>I've helped sales professionals land roles at companies I never recruited for. A recruiter's eye and a seller's eye on your resume, so it works anywhere you apply.</p>
+    </div>
+    <div class="wins" aria-label="Recent client results">
+      <div class="win"><b>Enterprise Solutions AE</b><span>at a startup</span></div>
+      <div class="win"><b>Account Executive</b><span>at a fintech</span><em>ADR to AE</em></div>
+      <div class="win"><b>Outside Account Executive</b><span>at a fintech</span><em>SDR to AE</em></div>
+      <div class="win"><b>SDR</b><span>at a tech company</span></div>
+      <div class="win"><b>BDR</b><span>new role</span></div>
+    </div>
+    <div class="ba">
+      <div class="before"><h3>Before</h3>
+        <p>"Generated $2M+ in annual revenue against a $___ target, achieving ___% of quota."</p>
+        <p>"Outreach to prospects and develop customer relationships."</p></div>
+      <div class="after"><h3>After</h3>
+        <p>"Achieved <mark>126% of annual quota</mark>, generating <mark>$849K in net profit against a $676K target</mark> and earning President's Club."</p>
+        <p>"Surpassed new hire revenue goals by generating <mark>$16,000 in margin within 5 months</mark>, exceeding the stretch goal by 113%."</p></div>
+    </div>
+    <div class="inc">
+      <div>
+        <ul>
+          <li>Summary rewritten for the role you want next</li>
+          <li>Your numbers found and put up front: quota, pipeline, deal size</li>
+          <li>Promotions and growth made obvious</li>
+          <li>Duties turned into results</li>
+          <li>Clean, applicant-tracking-friendly format</li>
+          <li>Sales keywords and your tech stack</li>
+          <li>LinkedIn profile updates available</li>
+          <li>Built for SDR to AE moves and career changers</li>
+        </ul>
+        <p class="small">Client results shared anonymously. Excerpts edited to remove identifying details.</p>
+      </div>
+      <div class="cta">
+        <h3>Get your resume reviewed</h3>
+        <p>Send your current resume and the role you're going for. I'll tell you what I'd change and how we can work together.</p>
+        <a class="btn" href="mailto:cebagley@revtalentr.com?subject=Resume%20services">Send my resume</a>
+        <p style="font-size:14px">Or email cebagley@revtalentr.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.talent{background:var(--sage-bg)}
+.talent .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
+.talent h2{margin-bottom:14px;color:var(--forest)}
+.talent p{color:var(--ink);opacity:.85}
+.talent ul{margin:18px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.talent li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px}
+.tcard{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;gap:12px}
+.tcard h3{font-size:24px}
+.tcard p{font-size:15.5px}
+@media(max-width:860px){.talent .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band talent" id="talent">
+  <div class="wrap">
+    <div>
+      <h2>Looking for your next sales or marketing role?</h2>
+      <p>Join the RevTalent talent pool. When a role fits what you're looking for, I'll reach out personally. No mass blasts, and your search stays confidential.</p>
+      <ul><li>SDR / BDR</li><li>Account Executive</li><li>Account Management</li><li>Sales leadership</li><li>Marketing</li><li>Recruiting</li><li>RevOps / CS</li></ul>
+    </div>
+    <div class="tcard">
+      <h3>Join the talent pool</h3>
+      <p>Email your resume and the kind of role you want next. Include your location and whether you're open to remote, hybrid or in-office.</p>
+      <a class="btn solid" href="mailto:cebagley@revtalentr.com?subject=Talent%20pool%3A%20resume">Send my resume</a>
+      <p style="font-size:14px;color:var(--soft)">Or email cebagley@revtalentr.com</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.contact h2{margin-bottom:16px}
+.contact .lead{color:var(--soft);margin-bottom:24px}
+.ways{display:grid;gap:12px}
+.ways a{display:flex;gap:12px;align-items:center;text-decoration:none;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+.ways a:hover{border-color:var(--sage)}
+.ways small{display:block;color:var(--soft);font-size:13px}
+.ways svg{width:22px;height:22px;flex:none}
+form{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;gap:14px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:11px 12px;min-height:46px}
+textarea{min-height:110px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.err{color:#b3261e;font-size:13.5px;font-weight:500;min-height:1em}
+.ok{background:var(--sage-bg);color:var(--forest);border-radius:10px;padding:12px;font-size:15px;display:none}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk about your next hire</h2>
+      <p class="lead">Grab a 15-minute intro call, or tell me what you're hiring for and I'll get back to you within one business day.</p>
+      <p style="margin:0 0 18px"><a class="btn solid" href="https://calendar.app.google/HH9jVZDgyUvqNzLF6" target="_blank" rel="noopener">Book a 15-minute call</a></p>
+      <div class="ways">
+        <a href="mailto:cebagley@revtalentr.com"><svg viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>cebagley@revtalentr.com<small>Email</small></span></a>
+        <a href="tel:+17702988431"><svg viewBox="0 0 24 24" fill="none" stroke="var(--forest)" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span>770.298.8431<small>Call or text</small></span></a>
+        <a href="https://www.linkedin.com/company/revtalent-recruiting/"><svg viewBox="0 0 24 24" fill="var(--forest)" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><rect x="6.5" y="10" width="2.5" height="7" fill="var(--paper)"/><circle cx="7.75" cy="7.2" r="1.4" fill="var(--paper)"/><path d="M11 10h2.4v1c.5-.8 1.4-1.2 2.4-1.2 1.9 0 2.7 1.2 2.7 3.2V17H16v-3.6c0-1-.3-1.6-1.2-1.6s-1.3.7-1.3 1.6V17H11z" fill="var(--paper)"/></svg><span>RevTalent on LinkedIn<small>Follow along</small></span></a>
+      </div>
+    </div>
+    <form id="f" novalidate>
+      <div class="row2">
+        <label for="nm">Your name<input id="nm" autocomplete="name" placeholder="Jordan Lee"></label>
+        <label for="co">Company<input id="co" autocomplete="organization" placeholder="Acme Software"></label>
+      </div>
+      <label for="em">Work email<input id="em" type="email" autocomplete="email" placeholder="jordan@acme.com"></label>
+      <div class="row2">
+        <label for="rl">Role you're hiring<select id="rl"><option>Account Executive</option><option>SDR / BDR</option><option>Sales leadership</option><option>Marketing</option><option>Recruiter / Talent</option><option>RevOps / Customer Success</option><option>Several roles</option></select></label>
+        <label for="ct">How many openings<select id="ct"><option>1</option><option>2–3</option><option>4 or more</option></select></label>
+      </div>
+      <label for="ms">Anything else I should know<textarea id="ms" placeholder="Timeline, location, what's been hard about this hire"></textarea></label>
+      <p class="err" id="er" aria-live="polite"></p>
+      <button class="btn solid" type="submit">Send to Cece</button>
+      <p class="ok" id="ok">Your email app should open with your note filled in. If it doesn't, email cebagley@revtalentr.com directly.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+footer{background:var(--ink);color:var(--bg);padding:28px max(5vw,18px)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+footer a{color:var(--bg)}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> RevTalent · Go-to-market recruiting for small and growing businesses · Atlanta, GA</span>
+    <span><a href="mailto:cebagley@revtalentr.com">cebagley@revtalentr.com</a> · 770.298.8431</span>
+  </div>
+</footer>
+
+<script>
+{
+  const s=document.getElementById('org');
+  const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const filled=new Set(['L','M0','r0-0','r0-1','r1-0','r2-0','r2-1','r2-2']);
+  const draw=()=>{
+    const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+    const pad=14,top=28,mid=H*0.40,low=H*0.80,cols=3;
+    const colW=(W-pad*2)/cols;
+    const leadW=Math.min(150,W*0.36),boxH=40,seat=Math.max(26,Math.min(40,colW/3.8));
+    let o='';
+    const box=(x,y,w,h,id,label)=>{
+      const f=filled.has(id);
+      o+=`<rect x="${x-w/2}" y="${y}" width="${w}" height="${h}" rx="10" fill="${f?'var(--forest)':'var(--paper)'}" stroke="${f?'var(--forest)':'var(--sage)'}" stroke-width="2" ${f?'':'stroke-dasharray="5 4"'}/>`;
+      if(label)o+=`<text x="${x}" y="${y+h/2+5}" text-anchor="middle" font-size="${W<420?12:13.5}" font-weight="600" font-family="Inter,sans-serif" fill="${f?'var(--forest-ink)':'var(--forest)'}">${label}</text>`;
+    };
+    const line=(x1,y1,x2,y2)=>{o+=`<path d="M${x1} ${y1} V${(y1+y2)/2} H${x2} V${y2}" fill="none" stroke="var(--line)" stroke-width="2"/>`};
+    const cx=W/2;
+    const labels=W<420?['SDRs','AEs','Mktg']:['SDR team','AE team','Marketing'];
+    const mLabels=W<420?['Mgr','Open','Open']:['Sales Mgr','Open: Dir.','Open: Mktg'];
+    const mw=Math.min(colW-16,130);
+    for(let c=0;c<cols;c++){
+      const x=pad+colW*c+colW/2;
+      line(cx,top+boxH,x,mid);
+      box(x,mid,mw,boxH,'M'+c,mLabels[c]);
+      const seatsPer=3,gap=6,rowW=seatsPer*seat+(seatsPer-1)*gap;
+      line(x,mid+boxH,x,low-seat*0.2);
+      for(let i=0;i<seatsPer;i++){
+        const sx=x-rowW/2+i*(seat+gap)+seat/2,id='r'+c+'-'+i,f=filled.has(id);
+        o+=`<circle cx="${sx}" cy="${low+seat/2}" r="${seat/2}" fill="${f?'var(--forest)':'var(--paper)'}" stroke="${f?'var(--forest)':'var(--sage)'}" stroke-width="2" ${f?'':'stroke-dasharray="4 3"'}/>`;
+        if(f)o+=`<circle cx="${sx}" cy="${low+seat*0.38}" r="${seat*0.14}" fill="var(--forest-ink)"/><path d="M${sx-seat*0.24} ${low+seat*0.78} q${seat*0.24} -${seat*0.3} ${seat*0.48} 0" fill="var(--forest-ink)"/>`;
+      }
+      o+=`<text x="${x}" y="${Math.min(H-4,low+seat+20)}" text-anchor="middle" font-size="13" font-family="Inter,sans-serif" fill="var(--soft)">${labels[c]}</text>`;
+    }
+    box(cx,top,leadW,boxH,'L',W<420?'Founder':'Founder / CRO');
+    s.innerHTML=o;
+  };
+  const ro=new ResizeObserver(draw);ro.observe(s);draw();
+
+  const f=document.getElementById('f'),er=document.getElementById('er'),ok=document.getElementById('ok');
+  const v=id=>document.getElementById(id).value.trim();
+  ['nm','co','em'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{er.textContent=''}));
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    if(!v('nm')||!v('co')){er.textContent='Add your name and company first.';return}
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('em'))){er.textContent='Enter a valid work email.';return}
+    const body=`Name: ${v('nm')}\nCompany: ${v('co')}\nEmail: ${v('em')}\nRole: ${v('rl')}\nOpenings: ${v('ct')}\n\n${v('ms')}`;
+    const url=`mailto:cebagley@revtalentr.com?subject=${encodeURIComponent('Hiring inquiry: '+v('co'))}&body=${encodeURIComponent(body)}`;
+    ok.style.display='block';
+    window.location.href=url;
+  });
+  document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
