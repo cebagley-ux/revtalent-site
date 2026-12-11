@@ -376,7 +376,7 @@ textarea{min-height:110px;resize:vertical}
       <label for="ms">Anything else I should know<textarea id="ms" placeholder="Timeline, location, what's been hard about this hire"></textarea></label>
       <p class="err" id="er" aria-live="polite"></p>
       <button class="btn solid" type="submit">Send to Cece</button>
-      <p class="ok" id="ok">Your email app should open with your note filled in. If it doesn't, email cebagley@revtalentr.com directly.</p>
+      <p class="ok" id="ok">Thanks! Your note is on its way. I'll get back to you within one business day.</p>
     </form>
   </div>
 </section>
@@ -439,10 +439,11 @@ footer a{color:var(--bg)}
     e.preventDefault();
     if(!v('nm')||!v('co')){er.textContent='Add your name and company first.';return}
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('em'))){er.textContent='Enter a valid work email.';return}
-    const body=`Name: ${v('nm')}\nCompany: ${v('co')}\nEmail: ${v('em')}\nRole: ${v('rl')}\nOpenings: ${v('ct')}\n\n${v('ms')}`;
-    const url=`mailto:cebagley@revtalentr.com?subject=${encodeURIComponent('Hiring inquiry: '+v('co'))}&body=${encodeURIComponent(body)}`;
-    ok.style.display='block';
-    window.location.href=url;
+    const btn=f.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending...';
+    fetch('https://formspree.io/f/mjyryvae',{method:'POST',headers:{'Accept':'application/json','Content-Type':'application/json'},
+      body:JSON.stringify({name:v('nm'),company:v('co'),email:v('em'),role:v('rl'),openings:v('ct'),message:v('ms'),_subject:'Hiring inquiry: '+v('co')})})
+    .then(r=>{if(!r.ok)throw 0;f.reset();ok.style.display='block';btn.textContent='Sent';})
+    .catch(()=>{er.textContent='Something went wrong. Please email cebagley@revtalentr.com directly.';btn.disabled=false;btn.textContent='Send to Cece';});
   });
   document.getElementById('yr').textContent=new Date().getFullYear();
 }
